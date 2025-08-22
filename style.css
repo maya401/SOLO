@@ -1,0 +1,52 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+header h1{
+    color: white;
+}
+p{
+    color: rgba(172, 255, 47, 0.53);
+    text-align: center;
+}
+#titre{
+    color: rgba(128, 128, 128, 0.313);
+    font-size: 300px;
+    text-align: center;
+    margin: auto;
+}
+h2{
+    color: white;
+}
+#title{
+    font-size: 13px;
+}
+
+.block{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+#titre{
+    position: absolute;
+      top: 50%; 
+     left: 50%; 
+     transform: translate(-50%, -50%); 
+}
+.btn{
+    margin-top: 20px;
+    width: 220px;
+    height: 30px;
+    background:gray;
+}
+
+
